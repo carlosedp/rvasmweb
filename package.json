@@ -5,7 +5,7 @@
   "license": "MIT",
   "version": "0.0.1",
   "dependencies": {
-    "jsdom": "^31.0.1"
+    "jsdom": "^31.2.0"
   },
   "devDependencies": {
     "vite": "^8.4.2",
